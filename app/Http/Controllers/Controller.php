@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Product;
+
+abstract class Controller
+{
+    // public function show($id){
+    //     $product=Product::find($id);
+
+    // }
+}
